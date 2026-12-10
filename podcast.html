@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Gladian Rivera Show</title>
-<meta name="description" content="The Gladian Rivera Show explores leadership, entrepreneurship, AI and technology, and human behavior.">
+<meta name="description" content="The Gladian Rivera Show explores the entrepreneur&rsquo;s journey, with threads of leadership, human behavior, and AI woven throughout.">
 <link rel="canonical" href="https://gladianrivera.com/podcast">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -15,12 +15,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gladian Rivera">
 <meta property="og:title" content="The Gladian Rivera Show">
-<meta property="og:description" content="Candid conversations on leadership, entrepreneurship, AI and technology, and human behavior.">
+<meta property="og:description" content="Candid conversations about the entrepreneur&rsquo;s journey, with threads of leadership, human behavior, and AI.">
 <meta property="og:url" content="https://gladianrivera.com/podcast">
 <meta property="og:image" content="https://gladianrivera.com/assets/podcast-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Gladian Rivera Show">
-<meta name="twitter:description" content="Candid conversations on leadership, entrepreneurship, AI and technology, and human behavior.">
+<meta name="twitter:description" content="Candid conversations about the entrepreneur&rsquo;s journey, with threads of leadership, human behavior, and AI.">
 <meta name="twitter:image" content="https://gladianrivera.com/assets/podcast-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,7 @@
   "name": "The Gladian Rivera Show",
   "url": "https://gladianrivera.com/podcast",
   "image": "https://gladianrivera.com/assets/podcast-cover.jpg",
-  "description": "Four threads run through every episode: leadership, entrepreneurship, AI and technology, and human behavior — explored through real experience and honest conversation.",
+  "description": "Every episode is rooted in the entrepreneur's journey: what it takes to build a business and who you become along the way, with threads of leadership, human behavior, and AI woven throughout.",
   "author": { "@type": "Person", "@id": "https://gladianrivera.com/#person", "name": "Gladian Rivera" },
   "webFeed": "https://www.youtube.com/@TheGladianRiveraShow",
   "sameAs": [
@@ -609,6 +609,105 @@
     .coffee-banner .btn-solid { margin: 0.35rem 0 0; padding: 0.65rem 1.2rem; font-size: 0.72rem; }
   }
 
+  /* ---------- be a guest ---------- */
+  .guest-section { padding: 0 0 clamp(4rem, 8vw, 6.5rem); scroll-margin-top: 6rem; }
+  .guest-panel {
+    padding: clamp(2rem, 4.5vw, 3.5rem);
+    border: 1px solid var(--ghost-border);
+    border-radius: 0.6rem;
+    background: linear-gradient(160deg, rgba(46, 26, 71, 0.35), rgba(255, 255, 255, 0.015) 60%);
+  }
+  .guest-intro { max-width: 760px; margin: 0 0 clamp(2rem, 4vw, 2.75rem); }
+  .guest-intro .section-heading { color: var(--salmon); margin: 0 0 1.1rem; }
+  .guest-intro h2 {
+    margin: 0 0 1.2rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .guest-intro h2 em { font-style: italic; font-weight: 500; color: var(--emerald-bright); }
+  .guest-intro p { margin: 0; font-size: 1.05rem; line-height: 1.75; color: rgba(229, 226, 225, 0.82); }
+  .guest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin: 0 0 clamp(2rem, 4vw, 2.75rem);
+  }
+  .guest-grid .pillar-card ul { margin: 0; padding: 0; list-style: none; }
+  .guest-grid .pillar-card li {
+    position: relative;
+    padding-left: 1rem;
+    margin: 0 0 0.6rem;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: rgba(229, 226, 225, 0.76);
+  }
+  .guest-grid .pillar-card li:last-child { margin-bottom: 0; }
+  .guest-grid .pillar-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 0.35rem;
+    height: 0.35rem;
+    border-radius: 50%;
+    background: var(--salmon);
+  }
+  .guest-disclaimer { margin: 1.5rem 0 0; text-align: center; font-size: 0.78rem; line-height: 1.6; color: rgba(229, 226, 225, 0.55); }
+  .guest-bar {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1rem 1rem 1rem 1.6rem;
+    border: 1px solid rgba(183, 110, 121, 0.38);
+    border-radius: 999px;
+    background: linear-gradient(120deg, rgba(46, 26, 71, 0.6), rgba(183, 110, 121, 0.14));
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+  }
+  .guest-bar:hover { border-color: var(--salmon); transform: translateY(-2px); }
+  .guest-bar-dot {
+    flex: 0 0 auto;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: var(--emerald-bright);
+    box-shadow: 0 0 0 4px rgba(31, 174, 116, 0.18);
+  }
+  .guest-bar-text { flex: 1 1 auto; display: flex; flex-direction: column; gap: 0.2rem; }
+  .guest-bar-label {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--emerald-bright);
+  }
+  .guest-bar-line { font-family: var(--font-display); font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--foreground); }
+  .guest-bar-line em { font-style: italic; color: var(--purple-bright); }
+  .guest-bar-cta {
+    flex: 0 0 auto;
+    padding: 0.85rem 1.6rem;
+    border-radius: 999px;
+    background: var(--salmon);
+    color: #1a0f12;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+  }
+  .guest-bar:hover .guest-bar-cta { background: #fff; }
+  .guest-bar-note { margin: 1.1rem 0 0; font-size: 0.92rem; line-height: 1.65; color: rgba(229, 226, 225, 0.75); text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .guest-bar:hover { transform: none; } }
+  @media (max-width: 640px) {
+    .guest-bar { flex-wrap: wrap; justify-content: center; text-align: center; border-radius: 1rem; padding: 1.2rem 1.1rem; }
+    .guest-bar-dot { display: none; }
+    .guest-bar-cta { width: 100%; text-align: center; }
+  }
+  @media (max-width: 900px) { .guest-grid { grid-template-columns: 1fr; } }
+
   /* ---------- press / "as seen in" ---------- */
   .press-section { padding: 0 0 clamp(4rem, 8vw, 6.5rem); }
   .press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
@@ -695,7 +794,7 @@
     <div class="page-hero-inner">
       <p class="eyebrow">A New Podcast</p>
       <h1>The Gladian<em>Rivera Show</em></h1>
-      <p class="lede">Four threads run through every episode: leadership, entrepreneurship, AI and technology, and human behavior — explored through real experience and honest conversation.</p>
+      <p class="lede">Every episode is rooted in the entrepreneur&rsquo;s journey: what it takes to build a business and who you become along the way, with threads of leadership, human behavior, and AI woven throughout.</p>
       <div class="hero-actions">
         <a class="btn-solid" href="https://youtu.be/lGc72NzV5cg" target="_blank" rel="noopener">Watch Latest Episode →</a>
         <a class="btn-ghost" href="https://open.spotify.com/episode/6Y3JRe4AGnwAxPsWca0jcG" target="_blank" rel="noopener">Listen on Spotify</a>
@@ -746,12 +845,12 @@
       <p class="section-heading">What the Show Covers</p>
       <div class="pillar-grid">
         <div class="pillar-card">
-          <h3>Leadership</h3>
-          <p>Presence, congruency, trust, and leading under pressure — what happens between people when the stakes are real.</p>
-        </div>
-        <div class="pillar-card">
           <h3>Entrepreneurship</h3>
           <p>Sales, energy, pitching, business decisions, and starting before you feel ready.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Leadership</h3>
+          <p>Presence, congruency, trust, and leading under pressure — what happens between people when the stakes are real.</p>
         </div>
         <div class="pillar-card">
           <h3>AI &amp; Technology</h3>
@@ -966,6 +1065,58 @@
     </div>
   </section>
 
+
+  <section class="guest-section" id="be-a-guest" aria-labelledby="guest-title">
+    <div class="wrap">
+      <div class="guest-panel">
+        <div class="guest-intro">
+          <p class="section-heading">Be a Guest on the Show</p>
+          <h2 id="guest-title">You don&rsquo;t need a polished story. <em>You just need an honest one.</em></h2>
+          <p>The Gladian Rivera Show is about the entrepreneur&rsquo;s journey: what it takes to build a business and who you become along the way. Each conversation is rooted in entrepreneurship, with threads of leadership, human behavior, and AI woven throughout.</p>
+        </div>
+
+        <div class="guest-grid">
+          <div class="pillar-card">
+            <h3>Who we&rsquo;re looking for</h3>
+            <ul>
+              <li>Entrepreneurs who have run their business full time for at least 3 years</li>
+              <li>Founders from any industry with a story worth sharing</li>
+              <li>People ready to speak openly about their wins, setbacks, and lessons</li>
+            </ul>
+          </div>
+          <div class="pillar-card">
+            <h3>What we&rsquo;ll talk about</h3>
+            <ul>
+              <li>Your journey and what led you to start</li>
+              <li>What you do, who you help, and what sets you apart</li>
+              <li>How you lead, make decisions, and handle pressure</li>
+              <li>What you wish you&rsquo;d known when you started, and how you&rsquo;ve grown through setbacks</li>
+              <li>How you&rsquo;re using AI and technology in your business, or still figuring it out</li>
+            </ul>
+          </div>
+          <div class="pillar-card">
+            <h3>What to expect</h3>
+            <ul>
+              <li>A 30 to 60 minute conversation, recorded virtually on Thursday evenings</li>
+              <li>Your episode shared on YouTube, Spotify, Apple Podcasts, and more</li>
+            </ul>
+          </div>
+        </div>
+
+        <a class="guest-bar" href="https://form.jotform.com/263224084504047" target="_blank" rel="noopener">
+          <span class="guest-bar-dot" aria-hidden="true"></span>
+          <span class="guest-bar-text">
+            <span class="guest-bar-label">Now Booking Guests</span>
+            <span class="guest-bar-line">Have a founder story? <em>Be on the show.</em></span>
+          </span>
+          <span class="guest-bar-cta">Apply to Be a Guest →</span>
+        </a>
+        <p class="guest-bar-note">If you&rsquo;re selected, we&rsquo;ll ask for a short bio, your website and social media links, and a headshot.</p>
+
+        <p class="guest-disclaimer">Guest appearances are not endorsements. The show and its sponsor do not endorse guests&rsquo; products or claims.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="press-section">
     <div class="wrap">
