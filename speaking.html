@@ -457,6 +457,106 @@
   }
   .back-link:hover { color: var(--salmon); }
 
+
+  /* ---------- media kit ---------- */
+  .kit-hero { padding: clamp(7rem, 14vh, 8.5rem) 0 clamp(3rem, 6vw, 4.5rem); }
+  .kit-hero-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .kit-photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; border-radius: 0.4rem; border: 1px solid var(--ghost-border); display: block; }
+  .kit-eyebrow { font-size: 0.72rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--emerald-bright); margin: 0 0 1.4rem; }
+  .kit-hero h1 { margin: 0 0 1.2rem; font-family: var(--font-display); font-weight: 700; font-size: clamp(2.8rem, 6.5vw, 4.8rem); line-height: 1.05; }
+  .kit-hero h1 em { font-style: italic; font-weight: 600; color: var(--purple-bright); }
+  .kit-tagline { margin: 0 0 1.6rem; font-family: var(--font-display); font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.45; color: rgba(229, 226, 225, 0.9); max-width: 34ch; }
+  .kit-roles { margin: 0 0 2rem; padding-top: 1.3rem; border-top: 1px solid var(--ghost-border); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; line-height: 2; text-transform: uppercase; color: rgba(229, 226, 225, 0.75); }
+  .kit-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+  .kit-note { margin: 1.3rem 0 0; font-size: 0.85rem; color: rgba(229, 226, 225, 0.6); }
+
+  .kit-stats { padding: 0 0 clamp(3rem, 6vw, 4.5rem); }
+  .kit-stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.6fr); gap: 1.2rem; }
+  .kit-stat, .kit-quote { padding: 1.5rem 1.5rem 1.6rem; border: 1px solid var(--ghost-border); border-radius: 0.4rem; background: rgba(255, 255, 255, 0.02); }
+  .kit-stat strong { display: block; margin-bottom: 0.6rem; font-family: var(--font-display); font-weight: 600; font-size: 2.3rem; line-height: 1; color: var(--salmon); }
+  .kit-stat:nth-child(2) strong { color: var(--purple-bright); }
+  .kit-stat:nth-child(3) strong { color: var(--foreground); }
+  .kit-stat p { margin: 0; font-size: 0.9rem; line-height: 1.55; color: rgba(229, 226, 225, 0.76); }
+  .kit-quote { border-left: 3px solid var(--purple-bright); background: rgba(46, 26, 71, 0.35); }
+  .kit-quote p.kit-label { margin: 0 0 0.8rem; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--purple-bright); }
+  .kit-quote blockquote { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 1.15rem; line-height: 1.55; color: rgba(229, 226, 225, 0.92); }
+
+  .kit-about { padding: clamp(3rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--ghost-border); }
+  .kit-about-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 4vw, 3rem); }
+  .kit-about h2, .kit-block h2 { margin: 0 0 1.8rem; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.15; }
+  .kit-about h2 em, .kit-block h2 em { font-style: italic; color: var(--purple-bright); }
+  .kit-about-col p { margin: 0 0 1.1rem; font-size: 0.98rem; line-height: 1.7; color: rgba(229, 226, 225, 0.8); }
+  .kit-card { padding: 1.4rem 1.5rem; border: 1px solid var(--ghost-border); border-radius: 0.4rem; }
+  .kit-card .kit-label { margin: 0 0 0.8rem; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--emerald-bright); }
+  .kit-card h3 { margin: 0 0 0.8rem; font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; line-height: 1.35; }
+  .kit-card p { margin: 0; font-size: 0.88rem; color: rgba(229, 226, 225, 0.75); }
+  .kit-card a { color: var(--salmon); }
+
+  .kit-block { padding: clamp(3rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--ghost-border); }
+  .kit-block-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem; margin-bottom: 2rem; }
+  .kit-block-head h2 { margin: 0; }
+  .kit-block-head p { margin: 0; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(229, 226, 225, 0.6); }
+  .format-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+  .format-card { display: flex; flex-direction: column; padding: 1.3rem 1.3rem 1.4rem; border: 1px solid var(--ghost-border); border-radius: 0.4rem; background: rgba(255, 255, 255, 0.02); }
+  .format-card span { font-size: 0.72rem; font-weight: 700; color: var(--salmon); margin-bottom: 0.6rem; }
+  .format-card h3 { margin: 0 0 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--ghost-border); font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; flex: 1; }
+  .format-card p { margin: 0; font-size: 0.85rem; line-height: 1.5; color: var(--purple-bright); }
+  .also-talk { display: grid; grid-template-columns: auto 1fr; gap: 1rem 2rem; align-items: center; margin-top: 1.2rem; padding: 1.2rem 1.5rem; border: 1px solid var(--ghost-border); border-radius: 0.4rem; }
+  .also-talk p { margin: 0; font-size: 0.95rem; line-height: 1.6; color: rgba(229, 226, 225, 0.82); }
+  .also-talk p.kit-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--salmon); white-space: nowrap; }
+
+  .kit-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); }
+  .kit-two .kit-eyebrow { margin-bottom: 0.9rem; }
+  .highlights { margin: 0; padding: 1.5rem 1.6rem; list-style: none; border: 1px solid var(--ghost-border); border-top: 3px solid var(--purple-bright); border-radius: 0.4rem; background: rgba(255, 255, 255, 0.02); }
+  .highlights li { position: relative; padding: 0 0 0 1.5rem; margin: 0 0 1.1rem; font-size: 0.93rem; line-height: 1.6; color: rgba(229, 226, 225, 0.78); }
+  .highlights li:last-child { margin-bottom: 0; }
+  .highlights li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 7px; height: 7px; background: var(--salmon); transform: rotate(45deg); }
+  .highlights li:nth-child(even)::before { background: var(--purple-bright); }
+  .highlights strong { color: var(--foreground); }
+  .testimonials { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .testimonial { margin: 0; padding: 1.4rem 1.5rem; border: 1px solid var(--ghost-border); border-radius: 0.4rem; background: rgba(255, 255, 255, 0.02); }
+  .testimonial.featured { grid-column: 1 / -1; border-left: 3px solid var(--salmon); }
+  .testimonial blockquote { margin: 0 0 1rem; font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.55; color: rgba(229, 226, 225, 0.92); }
+  .testimonial.featured blockquote { font-size: 1.15rem; }
+  .testimonial figcaption { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--salmon); }
+  .testimonial:not(.featured) figcaption { color: var(--purple-bright); }
+
+  .book-section { padding: clamp(3.5rem, 7vw, 5rem) 0; border-top: 1px solid var(--ghost-border); background: rgba(46, 26, 71, 0.18); scroll-margin-top: 4rem; }
+  .book-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 0.9fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: start; }
+  .book-intro h2 { margin: 0 0 1rem; font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.12; }
+  .book-intro h2 em { font-style: italic; color: var(--salmon); }
+  .book-intro p:not(.kit-eyebrow) { margin: 0 0 1.6rem; font-size: 0.98rem; line-height: 1.7; color: rgba(229, 226, 225, 0.8); }
+  .book-intro ul { margin: 1.4rem 0 0; padding: 0; list-style: none; font-size: 0.88rem; }
+  .book-intro li { margin-bottom: 0.4rem; }
+  .book-intro li a { color: rgba(229, 226, 225, 0.75); }
+  .book-intro li a:hover, .book-card a:hover { color: var(--salmon); }
+  .book-card { padding: 1.5rem 1.6rem; border: 1px solid rgba(183, 110, 121, 0.55); border-radius: 0.4rem; background: var(--background); }
+  .book-card.alt { border-color: rgba(214, 188, 244, 0.45); }
+  .book-card .kit-label { margin: 0 0 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--ghost-border); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--salmon); }
+  .book-card.alt .kit-label { color: var(--purple-bright); }
+  .book-card a { display: block; margin: 0 0 0.7rem; font-size: 0.95rem; font-weight: 600; word-break: break-word; }
+
+  @media (max-width: 1000px) {
+    .kit-stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .kit-quote { grid-column: 1 / -1; }
+    .kit-about-grid { grid-template-columns: 1fr 1fr; }
+    .kit-about-grid > :first-child { grid-column: 1 / -1; }
+    .format-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .kit-two { grid-template-columns: 1fr; }
+    .book-grid { grid-template-columns: 1fr 1fr; }
+    .book-intro { grid-column: 1 / -1; }
+  }
+  @media (max-width: 700px) {
+    .kit-hero-grid { grid-template-columns: 1fr; }
+    .kit-photo { max-width: 360px; }
+    .kit-stats-grid { grid-template-columns: 1fr; }
+    .kit-about-grid { grid-template-columns: 1fr; }
+    .format-grid { grid-template-columns: 1fr 1fr; }
+    .also-talk { grid-template-columns: 1fr; }
+    .testimonials { grid-template-columns: 1fr; }
+    .book-grid { grid-template-columns: 1fr; }
+  }
+
   /* ---------- footer ---------- */
   footer {
     border-top: 1px solid var(--ghost-border);
@@ -527,7 +627,7 @@
   <div class="floating-nav-links" id="floating-nav-links">
     <a href="/">Home</a>
     <a href="/about">About</a>
-    <a href="/work-with-me" class="current">Work With Me</a>
+    <a href="/speaking" class="current">Speaking</a>
     <a href="/podcast">Podcast</a>
     <a href="/book">Book</a>
     <a href="/contact">Contact</a>
@@ -535,38 +635,135 @@
 </nav>
 
 <main id="main-content">
-    <div class="wrap back-link-row">
-      <a href="/work-with-me" class="back-link">← Work With Me</a>
-    </div>
-  <section class="page-hero">
-    <div class="page-hero-inner">
-      <p class="eyebrow">Speaking</p>
-      <h1>Speaking<em>engagements.</em></h1>
-      <p class="lede">Talks, panels, and workshops that inspire, challenge, and equip leaders &mdash; on responsible AI, resilience, entrepreneurship, and human-centered leadership.</p>
-      <a class="btn-solid" href="/contact">Book a Speaking Engagement →</a>
+  <section class="kit-hero" aria-labelledby="kit-title">
+    <div class="wrap kit-hero-grid">
+      <img class="kit-photo" src="assets/speaking/media-kit-headshot.webp" alt="Portrait of Gladian Rivera" width="900" height="1125">
+      <div>
+        <p class="kit-eyebrow">Speaker Kit &middot; Ideas. Impact. Transformation.</p>
+        <h1 id="kit-title">Gladian <em>Rivera</em></h1>
+        <p class="kit-tagline">I help you reverse engineer your dreams so you can get the results you deserve.</p>
+        <p class="kit-roles">AI Operations Strategist &bull; Author &bull; Servant Leader &bull; High-Stakes Leadership &bull; International Speaker</p>
+        <div class="kit-actions">
+          <a class="btn-solid" href="#book">Book Me to Speak →</a>
+          <a class="ghost-btn" href="assets/speaking/Gladian-Rivera-Speaker-Media-Kit.pdf" download>Download Media Kit (PDF)</a>
+        </div>
+        <p class="kit-note">English &amp; Spanish &middot; In person or virtual</p>
+      </div>
     </div>
   </section>
 
-  <section class="topics-section">
+  <section class="kit-stats" aria-label="At a glance">
+    <div class="wrap kit-stats-grid">
+      <div class="kit-stat"><strong>15+</strong><p>years across federal, state, healthcare and non-governmental organizations (NGOs)</p></div>
+      <div class="kit-stat"><strong>2024</strong><p>Director&rsquo;s Award, U.S. Department of Justice, Executive Office for United States Attorneys</p></div>
+      <div class="kit-stat"><strong>2</strong><p>languages, English and Spanish</p></div>
+      <div class="kit-quote">
+        <p class="kit-label">What I mean by servant leader</p>
+        <blockquote>&ldquo;To me, a servant leader holds the standard and takes care of the people. You serve the mission and your team, and you stay whole while you do it.&rdquo;</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-about" aria-labelledby="kit-about-title">
+    <div class="wrap kit-about-grid">
+      <div>
+        <p class="kit-eyebrow">About Me</p>
+        <h2 id="kit-about-title">High stakes have been part of my work <em>all along.</em></h2>
+        <div class="kit-card">
+          <p class="kit-label">Author &amp; Host</p>
+          <h3><a href="/book">The Sovereign Leader: Leading From Inner Authority After the Forge</a></h3>
+          <p>Host of <a href="/podcast">The Gladian Rivera Show</a></p>
+        </div>
+      </div>
+      <div class="kit-about-col">
+        <p>I started out teaching martial arts, then worked with a number of non-governmental organizations (NGOs) before I ever stepped into corrections. Later I served at the U.S. Attorney&rsquo;s Office for the Eastern District of New York, part of the U.S. Department of Justice.</p>
+        <p>Working extensively with crime victims gave me active listening tools. I learned how to navigate difficult situations and high-stakes conversations.</p>
+        <p>In correctional facilities, I assembled, deployed and led Critical Incident Stress Management teams in the immediate aftermath of incidents in the prison system. I established the first trauma-informed program in a women&rsquo;s correctional facility to help women address the aftermath of sexual violence.</p>
+      </div>
+      <div class="kit-about-col">
+        <p>I co-created a federal reentry court program that earned the U.S. Department of Justice 2024 Executive Office for United States Attorneys Director&rsquo;s Award for Superior Performance. Today I run Obsidian Rising, I host <em>The Gladian Rivera Show</em> and I am the author of <em>The Sovereign Leader: Leading From Inner Authority After the Forge</em>.</p>
+        <p>I am a Latina, I speak English and Spanish, and I hold a fourth-degree black belt in Taekwondo. Teaching martial arts showed me that every expert once stood at white belt. That is how I teach: start where you are, then practice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-block" aria-labelledby="formats-title">
     <div class="wrap">
-      <p class="section-heading">Topics</p>
-      <div class="topic-grid">
-        <div class="topic-card">
-          <h3>Responsible AI</h3>
-          <p>What AI should handle, what stays off-limits, and where a human has to make the final call &mdash; practical guardrails for teams putting AI to work.</p>
+      <p class="kit-eyebrow">Formats</p>
+      <div class="kit-block-head">
+        <h2 id="formats-title">In person or virtual, <em>English or Spanish</em></h2>
+        <p>Tailored to your room &amp; audience</p>
+      </div>
+      <div class="format-grid">
+        <div class="format-card"><span>01</span><h3>Keynote</h3><p>30 to 60 minutes</p></div>
+        <div class="format-card"><span>02</span><h3>Workshop</h3><p>60 to 120 minutes, hands on</p></div>
+        <div class="format-card"><span>03</span><h3>Panel or fireside</h3><p>As the program needs</p></div>
+        <div class="format-card"><span>04</span><h3>Webinar</h3><p>60 minutes with live demos</p></div>
+        <div class="format-card"><span>05</span><h3>Podcast guest</h3><p>A real conversation</p></div>
+      </div>
+      <div class="also-talk">
+        <p class="kit-label">Also happy to talk about</p>
+        <p>Navigating uncertainty. Going from public service to founder. Discipline lessons from the martial arts. Mindset and resilience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="kit-block" aria-label="Speaker highlights and testimonials">
+    <div class="wrap kit-two">
+      <div>
+        <p class="kit-eyebrow">For Event Hosts</p>
+        <h2>Speaker Highlights</h2>
+        <ul class="highlights">
+          <li><strong>2024 DOJ Director&rsquo;s Award Winner:</strong> Co-created a federal reentry court program honored with the U.S. Department of Justice EOUSA Director&rsquo;s Award for Superior Performance.</li>
+          <li><strong>15+ Years in High-Stakes Leadership:</strong> Executive experience across federal, state, healthcare, corrections, and NGO environments.</li>
+          <li><strong>International Bilingual Speaker:</strong> Presents in English and Spanish, with global conference stages in Paris, France and Valencia, Spain.</li>
+          <li><strong>Founder &amp; CEO, Obsidian Rising LLC:</strong> AI operations strategist helping leaders and teams turn clarity into operational results.</li>
+          <li><strong>Author &amp; Show Host:</strong> Author of <em>The Sovereign Leader: Leading From Inner Authority After the Forge</em> and host of <em>The Gladian Rivera Show</em>.</li>
+          <li><strong>4th-Degree Black Belt in Taekwondo:</strong> Latina leader bringing martial arts discipline and calm under pressure to every room.</li>
+        </ul>
+      </div>
+      <div>
+        <p class="kit-eyebrow">Testimonials</p>
+        <h2>What Hosts &amp; Attendees Say</h2>
+        <div class="testimonials">
+          <figure class="testimonial featured">
+            <blockquote>&ldquo;Ms Rivera&rsquo;s presentation on using AI in government bidding was packed with valuable information for businesses interested in pursuing contracting opportunities. &hellip; I look forward to inviting her back to provide another training for our small business community.&rdquo;</blockquote>
+            <figcaption>Nadine Clark, UCEDC APEX Accelerator</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>&ldquo;Very informative and detailed presentation. Glad I attended.&rdquo;</blockquote>
+            <figcaption>Attendee, NJSBDC Conference, 2026</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>&ldquo;Class was very informative and being intermediate AI user, I decided to attend advanced class which taught me more!&rdquo;</blockquote>
+            <figcaption>Attendee, NJSBDC Conference, 2026</figcaption>
+          </figure>
         </div>
-        <div class="topic-card">
-          <h3>AI for Small Business</h3>
-          <p>Hands-on sessions on using free and low-cost AI tools to save time and strengthen operations, no technical background required.</p>
-        </div>
-        <div class="topic-card">
-          <h3>Leadership &amp; Resilience</h3>
-          <p>Leading from inner authority &mdash; staying whole under pressure, and building the judgment that holds when the stakes are real.</p>
-        </div>
-        <div class="topic-card">
-          <h3>Entrepreneurship</h3>
-          <p>Building companies and systems with care: the operational reality behind the strategy, drawn from founding and running her own.</p>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-section" id="book" aria-labelledby="book-title">
+    <div class="wrap book-grid">
+      <div class="book-intro">
+        <p class="kit-eyebrow">Book a Speaking Engagement</p>
+        <h2 id="book-title">Let&rsquo;s talk about your <em>event.</em></h2>
+        <p>Conferences, panels, workshops, corporate sessions, and community programs, in English or Spanish, in person or virtual.</p>
+        <a class="btn-solid" href="/contact">Book a Speaking Engagement →</a>
+        <ul>
+          <li><a href="https://gladianrivera.com">gladianrivera.com</a></li>
+          <li><a href="https://obsidianrisingllc.com" target="_blank" rel="noopener">obsidianrisingllc.com</a></li>
+        </ul>
+      </div>
+      <div class="book-card">
+        <p class="kit-label">Book Me to Speak</p>
+        <a href="mailto:contact@obsidianrisingllc.com">contact@obsidianrisingllc.com</a>
+        <a href="tel:+19088583695">908-858-3695</a>
+      </div>
+      <div class="book-card alt">
+        <p class="kit-label">LinkedIn</p>
+        <a href="https://www.linkedin.com/in/gladianrivera/" target="_blank" rel="noopener">linkedin.com/in/gladianrivera</a>
+        <a href="assets/speaking/Gladian-Rivera-Speaker-Media-Kit.pdf" download>Download the media kit (PDF)</a>
       </div>
     </div>
   </section>
