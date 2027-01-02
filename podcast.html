@@ -840,7 +840,7 @@
       <h1>The Gladian<em>Rivera Show</em></h1>
       <p class="lede">Every episode is rooted in the entrepreneur&rsquo;s journey: what it takes to build a business and who you become along the way, with threads of leadership, human behavior, and AI woven throughout.</p>
       <div class="hero-actions">
-        <a class="btn-solid" href="https://youtu.be/1g1YpFJo3qE" target="_blank" rel="noopener">Watch Latest Episode →</a>
+        <a class="btn-solid" href="https://youtu.be/gHhTPB2cDyk" target="_blank" rel="noopener">Watch Latest Episode →</a>
       </div>
       <div class="platforms">
         <h2 class="platforms-title" id="platforms-title">Available Worldwide</h2>
@@ -934,7 +934,7 @@
         <div>
           <span class="episode-pillar">Entrepreneurship</span>
           <h3>Purpose Is Built, Not Found, with Vaishu Patel</h3>
-          <p><strong>Premieres December 31, 2026.</strong> What if purpose isn&rsquo;t something you find, but something you build? Gladian sits down with Vaishu Patel, entrepreneur, private coach, speaker, podcaster and author of <em>Purpose Isn&rsquo;t Found, It&rsquo;s Built</em>. Vaishu came to the United States from India at 18 and discovered her family was facing an eight-figure debt. As the only one in her family who spoke English, she stepped in and went on to build an eight-figure business. In this end-of-year conversation heading into 2027, she shares what that success cost, what she learned from deals gone wrong, and how her postpartum experience shaped the work she does today &mdash; choosing mentors and playing the long game, the family moments sacrificed along the way, boundaries, red flags in business partners and self-forgiveness, testing your values when money and reputation are on the line, launching before it&rsquo;s perfect and keeping &ldquo;delusional faith,&rdquo; and supporting postpartum and youth mental health.</p>
+          <p>What if purpose isn&rsquo;t something you find, but something you build? Gladian sits down with Vaishu Patel, entrepreneur, private coach, speaker, podcaster and author of <em>Purpose Isn&rsquo;t Found, It&rsquo;s Built</em>. Vaishu came to the United States from India at 18 and discovered her family was facing an eight-figure debt. As the only one in her family who spoke English, she stepped in and went on to build an eight-figure business. In this end-of-year conversation heading into 2027, she shares what that success cost, what she learned from deals gone wrong, and how her postpartum experience shaped the work she does today &mdash; choosing mentors and playing the long game, the family moments sacrificed along the way, boundaries, red flags in business partners and self-forgiveness, testing your values when money and reputation are on the line, launching before it&rsquo;s perfect and keeping &ldquo;delusional faith,&rdquo; and supporting postpartum and youth mental health.</p>
           <div class="episode-tags"><span>Purpose</span><span>Mentorship</span><span>Boundaries</span><span>Mental Health</span></div>
           <div class="episode-links">
             <a href="https://youtu.be/gHhTPB2cDyk" target="_blank" rel="noopener">Watch on YouTube →</a>
@@ -1218,7 +1218,7 @@
         </a>
         <p class="guest-bar-note">If you&rsquo;re selected, we&rsquo;ll ask for a short bio, your website and social media links, and a headshot.</p>
 
-        <p class="guest-disclaimer">Guest appearances are not endorsements. The show and its sponsor do not endorse guests&rsquo; products or claims.</p>
+        <p class="guest-disclaimer">The Gladian Rivera Show is intended for informational and educational purposes. Views, opinions and claims expressed by guests are their own and do not necessarily reflect those of Gladian Rivera, The Gladian Rivera Show or Obsidian Rising LLC. Guest appearances do not constitute endorsements of their products, services or claims. Content should not be considered professional medical, legal, financial or investment advice.</p>
       </div>
     </div>
   </section>
@@ -1276,20 +1276,24 @@
       <a href="/services">Services</a>
     </nav>
     <div class="footer-bottom">
-      <span>&copy; 2026 Gladian Rivera. Ideas. Impact. Transformation.</span>
+      <span>&copy; <span class="js-copyright-year">2027</span> Gladian Rivera. Ideas. Impact. Transformation.</span>
       <div class="footer-legal">
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms &amp; Conditions</a>
+        <a href="/ai-policy">AI Usage &amp; Disclosure Policy</a>
         <a href="/accessibility">Accessibility</a>
       </div>
     </div>
-    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; 2026</p>
+    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; <span class="js-copyright-year">2027</span></p>
   </div>
 </footer>
 
 <script>
 (function () {
   "use strict";
+  document.querySelectorAll(".js-copyright-year").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
   var toggle = document.getElementById("nav-toggle");
   var links = document.getElementById("floating-nav-links");
   if (!toggle || !links) return;

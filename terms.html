@@ -272,7 +272,7 @@
     <div class="page-hero-inner">
       <p class="eyebrow">Legal</p>
       <h1>Terms &amp;<em>Conditions.</em></h1>
-      <p class="lede">Last updated: August 15, 2026</p>
+      <p class="lede">Last updated: January 2, 2027</p>
     </div>
   </section>
 
@@ -288,6 +288,11 @@
 
       <h2>External Links</h2>
       <p>This site links to third-party platforms including YouTube, Spotify, Amazon, and Obsidian Rising LLC. Those sites operate under their own terms and privacy policies, which are outside our control and responsibility.</p>
+
+      <h2>Editorial Standards and Corrections</h2>
+      <p>The Gladian Rivera Show makes good-faith efforts to present accurate, well-researched content, including content produced with the help of AI-assisted tools, as described in our <a href="/ai-policy" class="text-link">AI Usage &amp; Disclosure Policy</a>. Episodes include the personal opinions, experiences, and views of the host and guests, which are presented as such and should not be taken as verified factual claims or professional advice.</p>
+      <p>If you believe an episode or page contains a factual error, we will review credible correction requests and may add a correction, clarifying note, or updated description where warranted. Complaints involving privacy or intellectual property are reviewed and handled on a case-by-case basis. Submitting a request does not guarantee that an episode will be edited, unpublished, or removed; published episodes generally remain available once released.</p>
+      <p>To submit a correction request or a privacy or intellectual property complaint, reach out through the <a href="/contact" class="text-link">contact page</a>.</p>
 
       <h2>No Warranty</h2>
       <p>This site is provided "as is," without warranties of any kind, express or implied. We don't guarantee the site will be uninterrupted, error-free, or that its content is complete, accurate, or current.</p>
@@ -317,20 +322,24 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 Gladian Rivera. Ideas. Impact. Transformation.</span>
+      <span>&copy; <span class="js-copyright-year">2027</span> Gladian Rivera. Ideas. Impact. Transformation.</span>
       <div class="footer-legal">
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms &amp; Conditions</a>
+        <a href="/ai-policy">AI Usage &amp; Disclosure Policy</a>
         <a href="/accessibility">Accessibility</a>
       </div>
     </div>
-    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; 2026</p>
+    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; <span class="js-copyright-year">2027</span></p>
   </div>
 </footer>
 
 <script>
 (function () {
   "use strict";
+  document.querySelectorAll(".js-copyright-year").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
   var toggle = document.getElementById("nav-toggle");
   var links = document.getElementById("floating-nav-links");
   if (!toggle || !links) return;

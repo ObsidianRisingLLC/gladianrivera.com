@@ -435,14 +435,15 @@
       <a href="/services">Services</a>
     </nav>
     <div class="footer-bottom">
-      <span>&copy; 2026 Gladian Rivera. Ideas. Impact. Transformation.</span>
+      <span>&copy; <span class="js-copyright-year">2027</span> Gladian Rivera. Ideas. Impact. Transformation.</span>
       <div class="footer-legal">
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms &amp; Conditions</a>
+        <a href="/ai-policy">AI Usage &amp; Disclosure Policy</a>
         <a href="/accessibility">Accessibility</a>
       </div>
     </div>
-    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; 2026</p>
+    <p class="footer-credit">Created by Obsidian Rising LLC &mdash; <span class="js-copyright-year">2027</span></p>
   </div>
 </footer>
 
@@ -490,6 +491,9 @@
 <script>
 (function () {
   "use strict";
+  document.querySelectorAll(".js-copyright-year").forEach(function (el) {
+    el.textContent = new Date().getFullYear();
+  });
   var toggle = document.getElementById("nav-toggle");
   var links = document.getElementById("floating-nav-links");
   if (!toggle || !links) return;
